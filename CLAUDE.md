@@ -94,7 +94,7 @@ The look is deliberately modelled on manitagarwal.com. Keep these rules:
   - No scattered doodles, random dots or extra googly eyes. Only the hero has eyes.
   - No looping motion: clouds don't drift and stickers don't bob. Motion is limited to hover, the one-time reveal, the rotating word and the eyes.
   - The FAQ is a single straight column of white cards, and the open card turns lime.
-  - Thumbnail accent colour is **violet `#5b45e0`**. Never use red there, because it reads as Zomato's brand colour.
+  - Each thumbnail has its own accent colour, set in `ACC` in `_dev/thumbs/build.py`: Zomato Gold uses Zomato red `#e23744`, DigiHaat green `#0e9f6e`, Spraykart violet `#5b45e0`, Banas Dairy blue `#2563eb`. Red is only for the Zomato project; give any new project its own non-red colour.
 - **Mobile:** breakpoints are at 700px and 900px, at the bottom of `style.css`. Doodles and floats are hidden on mobile. Always check the layout at 390px width.
 
 ## 5. Content facts (source of truth, do not invent numbers)
@@ -146,7 +146,7 @@ The look is deliberately modelled on manitagarwal.com. Keep these rules:
 pip install playwright pillow && playwright install chromium
 python3 _dev/thumbs/build.py      # writes assets/thumbs/*.jpg
 ```
-- Each thumbnail is HTML defined in `build.py` (the `T[...]` entries): one chart of real numbers, a neutral ink colour, one violet accent and a "Drop-off" pin.
+- Each thumbnail is HTML defined in `build.py` (the `T[...]` entries): one chart of real numbers, a neutral ink colour, the project's accent colour (from `ACC`) and a "Drop-off" pin.
 - Size: 1280×800.
 
 **Add a case study:**
