@@ -341,7 +341,7 @@ th { background: var(--ink); color: #fff; font-weight: 600; font-size: 13px; }
   .foot .stage { min-height: 640px; padding: 24px; }
   .foot .hire { left: 24px; right: 24px; top: 74px; text-align: left; }
   .foot h2 { left: 24px; right: 24px; bottom: 140px; }
-  .foot .acts { left: 24px; right: auto; bottom: 28px; justify-items: start; grid-auto-flow: column; }
+  .foot .acts { left: 24px; right: 24px; bottom: 28px; display: flex; flex-wrap: wrap; gap: 8px; }
   .dock { gap: 6px; padding: 8px; }
   .dock a { width: 44px; height: 44px; }
   .cs-top { padding-top: 120px; }
