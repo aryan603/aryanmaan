@@ -1,0 +1,118 @@
+%-------------------------------------------------------------
+% Aryan Maan — Resume (v3: NSUT content density, ATS-clean layout)
+% Single column, no tables/images. Compile with pdflatex.
+%-------------------------------------------------------------
+\documentclass[10pt]{article}
+
+\usepackage[a4paper,top=0.36in,bottom=0.34in,left=0.42in,right=0.42in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{charter}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage[english]{babel}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{accent}{HTML}{1F4E79}
+\definecolor{mute}{HTML}{555555}
+\color{ink}
+\pagestyle{empty}
+\raggedright
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+\linespread{1.0}
+
+\titleformat{\section}{\bfseries\color{accent}}{}{0em}{\MakeUppercase}[\vspace{-3pt}\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{6pt}{3.5pt}
+
+\setlist[itemize]{leftmargin=0.15in, itemsep=1pt, topsep=1.5pt, parsep=0pt, label=\textbullet}
+
+% \head{Title}{right}  — one line, title left, meta right
+\newcommand{\head}[2]{\begin{tabularx}{\textwidth}{@{}X r@{}}\textbf{#1} & {\small #2}\\\end{tabularx}\par\vspace{-1pt}}
+\newcommand{\sub}[1]{{\small\itshape\color{mute}#1}\par\vspace{-1pt}}
+\newcommand{\lab}[1]{\textbf{#1:}~}
+
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+  {\LARGE \textbf{Aryan Maan}}\\[2pt]
+  Aspiring Product Manager (APM) \,|\, B.Tech Electrical Engineering, NSUT Delhi (2027)\\[1.5pt]
+  \small
+  \href{mailto:aryan.maan.ug23@nsut.ac.in}{aryan.maan.ug23@nsut.ac.in} \,|\,
+  +91 99907 35388 \,|\,
+  \href{https://www.linkedin.com/in/aryan-maan-a79bbb26a/}{linkedin.com/in/aryan-maan-a79bbb26a} \,|\,
+  \href{https://aryanmaan.vercel.app}{aryanmaan.vercel.app} \,|\, Delhi
+\end{center}
+\vspace{-8pt}
+
+%----------SUMMARY----------
+\section{Summary}
+Aspiring product manager: I talk to users to find where trust breaks, prioritise fixes with RICE and prove them with clickable prototypes and success metrics. Earned an offer for a DigiHaat (ONDC) case study.
+
+%----------EXPERIENCE----------
+\section{Professional Experience}
+\head{Business Analyst Intern \,|\, Spraykart (D2C fragrance brand)}{May 2026 -- Jul 2026}
+\begin{itemize}
+  \item \lab{Objective} Diagnose sales, retention and checkout KPIs using \textbf{676 orders, 2,261 cart sessions and 34 SKUs}.
+  \item \lab{Approach} Mapped the purchase funnel and built a \textbf{12-tab model} covering SKU performance, repeat cohorts, cart abandonment and COD/RTO; benchmarked Scentira and Bella Vita Organic on pricing, shipping and COD.
+  \item \lab{Outcome} Traced \textbf{73\% cart abandonment} to a mobile-UX and shipping-promise gap (75.9\% mobile vs.\ 62.7\% desktop; shipping time the top stated reason at 30\%) and caught a live FAQ-vs-policy mismatch; sized \textbf{COD at 65\% of orders with 10.1\% RTO} (vs.\ 0\% prepaid) as the largest margin leak.
+\end{itemize}
+
+%----------PROJECTS----------
+\section{Product \& Analytics Projects}
+\head{DigiHaat (ONDC buyer app) \,|\, Product Case Study \,|\, \textbf{Received an offer for this work}}{\href{https://drive.google.com/file/d/13yrIeOnQvIdLyv5JlwpskAeIkYl41IU4}{\underline{View deck}}}
+\begin{itemize}
+  \item \lab{Objective} Find the reliability gaps that block first orders on the ONDC buyer app and rank the fixes.
+  \item \lab{Approach} Ran a \textbf{10-user live audit} in Delhi NCR and mined \textbf{1,500+ app-store and web reviews}: 8/10 refused a first order without Cash on Delivery, 8/10 hit a 7-day delivery date instead of 10--60 min, 10/10 missed the Food tab buried 10th in navigation; isolated four structural flaws (unprotected paid orders, dead-end support bot, 10-vertical clutter, hidden price jumps).
+  \item \lab{Outcome} \textbf{RICE-ranked} fixes led by a delivery PIN with 20-min auto-refund (14.2) and a Food and 3-speed Grocery home (9.0); recommended reliability before category breadth. Built a \textbf{clickable before/after prototype} and 3-phase roadmap with 90-day KPI targets: order completion $\sim$70\% $\rightarrow$ \textbf{92\%+}, refund time 5--7 days $\rightarrow$ \textbf{$<$20 min}, support resolution 48 hrs $\rightarrow$ $\sim$2 min.
+\end{itemize}
+
+\head{Zomato Gold Retention Strategy \,|\, Consumer Subscription Case Study \,|\, Team project}{\href{https://drive.google.com/file/d/1QNgYRCQwbiGWBx0_F4gzTawbKXq-08ZY}{\underline{View deck}}}
+\begin{itemize}
+  \item \lab{Objective} Find why Gold members drop off at renewal and design a retention strategy.
+  \item \lab{Approach} Ran primary user research (\textbf{71-user survey, 10 in-depth interviews}); built \textbf{3 personas} and a 10-step journey map with an emotion curve to isolate \textbf{3 churn break-points}; benchmarked Gold vs.\ Swiggy One on pricing, perks and renewal value; screened 4 solutions with RICE.
+  \item \lab{Outcome} Client-style deck repositioning Gold from a discount card into a daily-habit membership across Eternal's four verticals: Rs.\ 399/3-mo Gold Unlimited bundle, 30-min Gold Priority ETA, VIP human support and context-aware Gold AI Picks; modelled cross-vertical attach of 1.0--2.3 apps per member.
+\end{itemize}
+
+\head{Banas Dairy -- Retail Growth Strategy \,|\, JBS Research Apprenticeship, Univ.\ of Cambridge}{Jan 2026 -- Apr 2026}
+\begin{itemize}
+  \item \lab{Objective} Find sales growth levers across a \textbf{56-store, Rs.\ 28.17 Cr} retail chain (8,018 SKUs).
+  \item \lab{Approach} Cleaned and unified \textbf{1.06M+ transactions} from 11 inconsistent files with Python/Pandas; built an interactive Excel dashboard (store, category, month).
+  \item \lab{Outcome} Found a \textbf{30x revenue gap} between top and bottom 10 stores (top 10 = 49\% of revenue) and FMCG 7.1\% vs.\ Staples 40.5\%; proposed a 3-pillar operating plan with a \textbf{3.5--4x ROI} forecast on Rs.\ 45--55L spend.
+\end{itemize}
+
+%----------EDUCATION----------
+\section{Education}
+\head{Netaji Subhas University of Technology, New Delhi \,|\, B.Tech, Electrical Engineering \,|\, CGPA 6.67/10}{2023 -- 2027}
+\head{Kendriya Vidyalaya Andrews Ganj, New Delhi \,|\, Class XII (CBSE): 82.6\% \,|\, Class X (CBSE): 81.6\%}{2022 \,|\, 2020}
+
+%----------ACHIEVEMENTS----------
+\section{Achievements \& Certifications}
+\begin{itemize}
+  \item \textbf{Round 2 Qualifier, BrAINWARS 2026 (Bain \& Company)} -- advanced past Brain Blitz among 1,700+ teams.
+  \item \textbf{National Shortlist, Smart India Hackathon 2025} -- \textit{SafeTrail}, among 4,000 teams from 86,000+ registrants; Udhgosh 2023 (IIT Kanpur) quarterfinalist.
+  \item \textbf{Courses:} NPTEL Innovation, Business \& Entrepreneurship -- Top 2\% of certified candidates (78/100); NPTEL Design Thinking -- 87/100; DBMS -- A+.
+\end{itemize}
+
+%----------LEADERSHIP----------
+\section{Leadership}
+\begin{itemize}
+  \item \textbf{Logistics Team Head, Moksha (NSUT's flagship fest)} -- led multi-venue operations for 3,000+ attendees: vendors, crowd flow and live contingency calls under a fixed budget.
+  \item \textbf{University Sports Captain, NSUT} -- ran events for 50+ participants across branch teams; Basketball champions, Inter-Branch \& Inter-Year (2024, 2026).
+  \item \textbf{NSS Operational Executive, NSUT} -- coordinated volunteers, transport, career counselling and polling-booth duty (10+ hrs/day).
+\end{itemize}
+
+%----------SKILLS----------
+\section{Skills}
+\begin{itemize}
+  \item \textbf{Product:} User research (surveys, interviews, live audits), personas, journey mapping, UI/UX audits, problem framing, PRDs, RICE prioritisation, roadmaps, prototyping, competitive analysis, KPIs \& success metrics
+  \item \textbf{Analytics:} SQL, Python (Pandas), Excel modelling \& dashboards, funnel \& cohort analysis, Shopify, 350+ LeetCode/GfG
+  \item \textbf{Tools \& languages:} PowerPoint, Google Workspace, Canva \,|\, English (Proficient), Hindi (Native)
+\end{itemize}
+
+\end{document}
