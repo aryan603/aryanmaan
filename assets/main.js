@@ -33,7 +33,7 @@ addEventListener('scroll', onScroll, { passive: true }); onScroll();
 // Rotating hero word
 const rot = document.getElementById('rot');
 if (rot && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  const words = ['funnel', 'churn', 'checkout', 'margin', 'metric'];
+  const words = ['drop off', 'give up', 'churn', 'bounce', 'drop off'];
   let i = 0;
   setInterval(() => { i = (i + 1) % words.length; rot.textContent = words[i]; }, 2200);
 }
